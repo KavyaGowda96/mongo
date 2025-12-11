@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Kavya Gowda",
+    "client_id": "C101",
+    "email": "kavya@gmail.com",
+    "phone": "9876543210",
+    "city": "Bangalore",
+    "status": "Active"
+  },
+  {
+    "name": "Rahul Kumar",
+    "client_id": "C102",
+    "email": "rahul@gmail.com",
+    "phone": "9123456780",
+    "city": "Mysore",
+    "status": "Active"
+  },
+  {
+    "name": "Ananya Rao",
+    "client_id": "C103",
+    "email": "ananya@gmail.com",
+    "phone": "9988776655",
+    "city": "Mangalore",
+    "status": "Inactive"
+  },
+  {
+    "name": "Prakash Shetty",
+    "client_id": "C104",
+    "email": "prakash@gmail.com",
+    "phone": "9012345678",
+    "city": "Udupi",
+    "status": "Active"
+  },
+  {
+    "name": "Sneha Raj",
+    "client_id": "C105",
+    "email": "sneha@gmail.com",
+    "phone": "9090909090",
+    "city": "Hassan",
+    "status": "Inactive"
+  }
+]

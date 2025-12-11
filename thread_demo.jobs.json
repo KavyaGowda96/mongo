@@ -1,0 +1,680 @@
+[{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38cf"
+  },
+  "name": "job-1",
+  "status": "done",
+  "priority": 1,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287185.2288396,
+  "finishedAt": 1763287187.708134,
+  "result": {
+    "processedBy": "worker-2",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38d0"
+  },
+  "name": "job-2",
+  "status": "done",
+  "priority": 2,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287182.9059644,
+  "finishedAt": 1763287185.122801,
+  "result": {
+    "processedBy": "worker-3",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38d1"
+  },
+  "name": "job-3",
+  "status": "done",
+  "priority": 3,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287181.4851916,
+  "finishedAt": 1763287184.1600523,
+  "result": {
+    "processedBy": "worker-2",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38d2"
+  },
+  "name": "job-4",
+  "status": "done",
+  "priority": 4,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287180.1665933,
+  "finishedAt": 1763287182.064048,
+  "result": {
+    "processedBy": "worker-1",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38d3"
+  },
+  "name": "job-5",
+  "status": "done",
+  "priority": 0,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287186.5785992,
+  "finishedAt": 1763287189.3816953,
+  "result": {
+    "processedBy": "worker-3",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38d4"
+  },
+  "name": "job-6",
+  "status": "done",
+  "priority": 1,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287185.2744246,
+  "finishedAt": 1763287186.3567243,
+  "result": {
+    "processedBy": "worker-4",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38d5"
+  },
+  "name": "job-7",
+  "status": "done",
+  "priority": 2,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287184.1321893,
+  "finishedAt": 1763287186.0766335,
+  "result": {
+    "processedBy": "worker-1",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38d6"
+  },
+  "name": "job-8",
+  "status": "done",
+  "priority": 3,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287181.635586,
+  "finishedAt": 1763287182.9041805,
+  "result": {
+    "processedBy": "worker-3",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38d7"
+  },
+  "name": "job-9",
+  "status": "done",
+  "priority": 4,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287180.1669283,
+  "finishedAt": 1763287181.4828024,
+  "result": {
+    "processedBy": "worker-2",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38d8"
+  },
+  "name": "job-10",
+  "status": "done",
+  "priority": 0,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287187.2738483,
+  "finishedAt": 1763287188.896741,
+  "result": {
+    "processedBy": "worker-1",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38d9"
+  },
+  "name": "job-11",
+  "status": "done",
+  "priority": 1,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287186.078381,
+  "finishedAt": 1763287187.2719204,
+  "result": {
+    "processedBy": "worker-1",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38da"
+  },
+  "name": "job-12",
+  "status": "done",
+  "priority": 2,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287184.1616738,
+  "finishedAt": 1763287185.2275517,
+  "result": {
+    "processedBy": "worker-2",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38db"
+  },
+  "name": "job-13",
+  "status": "done",
+  "priority": 3,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287182.065954,
+  "finishedAt": 1763287184.1302493,
+  "result": {
+    "processedBy": "worker-1",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38dc"
+  },
+  "name": "job-14",
+  "status": "done",
+  "priority": 4,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287180.167135,
+  "finishedAt": 1763287181.6342237,
+  "result": {
+    "processedBy": "worker-3",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38dd"
+  },
+  "name": "job-15",
+  "status": "done",
+  "priority": 0,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287187.4272795,
+  "finishedAt": 1763287189.0608845,
+  "result": {
+    "processedBy": "worker-4",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38de"
+  },
+  "name": "job-16",
+  "status": "done",
+  "priority": 1,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287186.3590024,
+  "finishedAt": 1763287187.4249895,
+  "result": {
+    "processedBy": "worker-4",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38df"
+  },
+  "name": "job-17",
+  "status": "done",
+  "priority": 2,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287185.12476,
+  "finishedAt": 1763287186.5768216,
+  "result": {
+    "processedBy": "worker-3",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38e0"
+  },
+  "name": "job-18",
+  "status": "done",
+  "priority": 3,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287182.43722,
+  "finishedAt": 1763287185.27357,
+  "result": {
+    "processedBy": "worker-4",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38e1"
+  },
+  "name": "job-19",
+  "status": "done",
+  "priority": 4,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287180.1678011,
+  "finishedAt": 1763287182.435583,
+  "result": {
+    "processedBy": "worker-4",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "69199fe4c3e453ca36cd38e2"
+  },
+  "name": "job-20",
+  "status": "done",
+  "priority": 0,
+  "createdAt": {
+    "$date": "2025-11-16T09:56:52.938Z"
+  },
+  "claimedAt": 1763287187.710107,
+  "finishedAt": 1763287189.1927552,
+  "result": {
+    "processedBy": "worker-2",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa2a"
+  },
+  "name": "job-1",
+  "status": "done",
+  "priority": 1,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287461.6296978,
+  "finishedAt": 1763287464.4340298,
+  "result": {
+    "processedBy": "worker-4",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa2b"
+  },
+  "name": "job-2",
+  "status": "done",
+  "priority": 2,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287459.678071,
+  "finishedAt": 1763287461.6280694,
+  "result": {
+    "processedBy": "worker-4",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa2c"
+  },
+  "name": "job-3",
+  "status": "done",
+  "priority": 3,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287457.2463946,
+  "finishedAt": 1763287459.918945,
+  "result": {
+    "processedBy": "worker-3",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa2d"
+  },
+  "name": "job-4",
+  "status": "done",
+  "priority": 4,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287455.4779782,
+  "finishedAt": 1763287457.439117,
+  "result": {
+    "processedBy": "worker-1",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa2e"
+  },
+  "name": "job-5",
+  "status": "done",
+  "priority": 0,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287463.7476063,
+  "finishedAt": 1763287465.4604628,
+  "result": {
+    "processedBy": "worker-3",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa2f"
+  },
+  "name": "job-6",
+  "status": "done",
+  "priority": 1,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287461.6927748,
+  "finishedAt": 1763287464.147003,
+  "result": {
+    "processedBy": "worker-2",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa30"
+  },
+  "name": "job-7",
+  "status": "done",
+  "priority": 2,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287459.9201264,
+  "finishedAt": 1763287461.6982098,
+  "result": {
+    "processedBy": "worker-3",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa31"
+  },
+  "name": "job-8",
+  "status": "done",
+  "priority": 3,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287457.4401255,
+  "finishedAt": 1763287460.0096788,
+  "result": {
+    "processedBy": "worker-1",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa32"
+  },
+  "name": "job-9",
+  "status": "done",
+  "priority": 4,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287455.6403193,
+  "finishedAt": 1763287458.0427856,
+  "result": {
+    "processedBy": "worker-4",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa33"
+  },
+  "name": "job-10",
+  "status": "done",
+  "priority": 0,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287464.1481102,
+  "finishedAt": 1763287465.1952798,
+  "result": {
+    "processedBy": "worker-2",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa34"
+  },
+  "name": "job-11",
+  "status": "done",
+  "priority": 1,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287461.6991374,
+  "finishedAt": 1763287463.7466333,
+  "result": {
+    "processedBy": "worker-3",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa35"
+  },
+  "name": "job-12",
+  "status": "done",
+  "priority": 2,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287460.0111313,
+  "finishedAt": 1763287461.778383,
+  "result": {
+    "processedBy": "worker-1",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa36"
+  },
+  "name": "job-13",
+  "status": "done",
+  "priority": 3,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287458.0458815,
+  "finishedAt": 1763287459.6769438,
+  "result": {
+    "processedBy": "worker-4",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa37"
+  },
+  "name": "job-14",
+  "status": "done",
+  "priority": 4,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287455.763272,
+  "finishedAt": 1763287458.3613195,
+  "result": {
+    "processedBy": "worker-2",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa38"
+  },
+  "name": "job-15",
+  "status": "done",
+  "priority": 0,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287464.4350324,
+  "finishedAt": 1763287467.3045607,
+  "result": {
+    "processedBy": "worker-4",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa39"
+  },
+  "name": "job-16",
+  "status": "done",
+  "priority": 1,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287461.7798715,
+  "finishedAt": 1763287464.6633847,
+  "result": {
+    "processedBy": "worker-1",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa3a"
+  },
+  "name": "job-17",
+  "status": "done",
+  "priority": 2,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287460.0286338,
+  "finishedAt": 1763287461.6910439,
+  "result": {
+    "processedBy": "worker-2",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa3b"
+  },
+  "name": "job-18",
+  "status": "done",
+  "priority": 3,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287458.3637106,
+  "finishedAt": 1763287460.0274868,
+  "result": {
+    "processedBy": "worker-2",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa3c"
+  },
+  "name": "job-19",
+  "status": "done",
+  "priority": 4,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287455.9644954,
+  "finishedAt": 1763287457.244896,
+  "result": {
+    "processedBy": "worker-3",
+    "ok": true
+  }
+},
+{
+  "_id": {
+    "$oid": "6919a19f14e33fd0b530fa3d"
+  },
+  "name": "job-20",
+  "status": "done",
+  "priority": 0,
+  "createdAt": {
+    "$date": "2025-11-16T10:04:15.396Z"
+  },
+  "claimedAt": 1763287464.6643474,
+  "finishedAt": 1763287466.2974627,
+  "result": {
+    "processedBy": "worker-1",
+    "ok": true
+  }
+}]
